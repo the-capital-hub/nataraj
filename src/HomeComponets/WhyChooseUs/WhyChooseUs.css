@@ -1,0 +1,494 @@
+
+/* =========================================
+   WHY CHOOSE US
+========================================= */
+
+.why-choose-section {
+  position: relative;
+  isolation: isolate;
+  width: 100%;
+  padding: 25px 0;
+  overflow: hidden;
+
+  background-color: #f4faff;
+  background-image: url("../../assets/home/whybg.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.why-choose-container {
+  position: relative;
+  z-index: 2;
+
+  width: min(95%, 1500px);
+  min-height: 570px;
+  margin: 0 auto;
+
+  display: grid;
+  grid-template-columns: minmax(350px, 0.78fr) minmax(0, 1.35fr);
+  align-items: center;
+  gap: 35px;
+}
+
+/* =========================================
+   DOCTOR AREA
+========================================= */
+
+.why-doctor-area {
+  position: relative;
+  align-self: stretch;
+  min-height: 550px;
+
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+}
+.why-doctor-blue-shape {
+  position: absolute;
+  z-index: 0;
+
+  inset: 0;
+  width: 100%;
+  height: 100%;
+
+  background-image: url("../../assets/home/doctor-bg.png");
+  background-size: contain;
+  background-position: center bottom;
+  background-repeat: no-repeat;
+
+  pointer-events: none;
+}
+
+/* Transparent doctor image */
+
+.why-doctor-image {
+  position: relative;
+  z-index: 2;
+
+  display: block;
+  width: 100%;
+  height: 100%;
+  max-width: 470px;
+  max-height: 550px;
+
+  object-fit: contain;
+  object-position: center bottom;
+}
+
+/* =========================================
+   CONTENT AREA
+========================================= */
+
+.why-content {
+  width: 100%;
+  min-width: 0;
+  padding: 15px 0;
+}
+
+.why-heading-area {
+  margin-bottom: 28px;
+}
+
+.why-section-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+
+  padding: 7px 20px 7px 9px;
+  margin-bottom: 20px;
+
+  color: #075b9b;
+  background: #e5f3ff;
+  border: 1px solid #d4eafb;
+  border-radius: 50px;
+
+  font-size: 14px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.why-label-icon {
+  width: 39px;
+  height: 39px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  color: #0876b9;
+  background: #ffffff;
+  border-radius: 50%;
+}
+
+.why-heading-area h2 {
+  margin: 0 0 19px;
+
+  color: #102f60;
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: clamp(38px, 4vw, 57px);
+  font-weight: 700;
+  line-height: 1.12;
+  letter-spacing: -1px;
+}
+
+.why-heading-area h2 span {
+  position: relative;
+  display: inline-block;
+  color: #39852d;
+}
+
+.why-heading-area h2 span::after {
+  content: "";
+  position: absolute;
+
+  left: 3%;
+  bottom: -8px;
+
+  width: 85%;
+  height: 5px;
+
+  background: #80ba43;
+  border-radius: 50%;
+  transform: rotate(-2deg);
+}
+
+.why-intro-description {
+  max-width: 750px;
+  margin: 0;
+
+  color: #4b596b;
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+/* =========================================
+   FEATURE GRID
+========================================= */
+
+.why-features-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.why-feature-card {
+  min-width: 0;
+  min-height: 145px;
+
+  display: flex;
+  align-items: center;
+  gap: 17px;
+
+  padding: 18px 20px;
+
+  background: rgba(255, 255, 255, 0.92);
+  border: 1px solid #e6f0f8;
+  border-radius: 24px;
+
+  box-shadow: 0 8px 22px rgba(35, 92, 132, 0.09);
+
+  transition:
+    box-shadow 0.3s ease,
+    border-color 0.3s ease;
+}
+
+.why-feature-card:hover {
+  border-color: #c9e4f6;
+  box-shadow: 0 13px 27px rgba(35, 92, 132, 0.14);
+}
+
+/* FEATURE ICON */
+
+.why-feature-icon {
+  flex-shrink: 0;
+
+  width: 78px;
+  height: 78px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  color: #0872b2;
+  background: #e5f4ff;
+  border-radius: 50%;
+}
+
+/* FEATURE TEXT */
+
+.why-feature-text {
+  min-width: 0;
+}
+
+.why-feature-text h3 {
+  margin: 0 0 8px;
+
+  color: #102f60;
+  font-size: 17px;
+  font-weight: 800;
+  line-height: 1.35;
+}
+
+.why-feature-text p {
+  margin: 0;
+
+  color: #455775;
+  font-size: 14px;
+  line-height: 1.55;
+}
+
+/* =========================================
+   LARGE DESKTOP
+========================================= */
+
+@media (min-width: 1400px) {
+  .why-choose-container {
+    gap: 45px;
+  }
+
+  .why-feature-card {
+    min-height: 155px;
+    padding: 20px 22px;
+  }
+
+  .why-feature-icon {
+    width: 85px;
+    height: 85px;
+  }
+
+  .why-feature-text h3 {
+    font-size: 18px;
+  }
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 1050px) {
+  .why-choose-container {
+    grid-template-columns: minmax(270px, 0.75fr) minmax(0, 1.25fr);
+    gap: 22px;
+  }
+
+  .why-doctor-area {
+    min-height: 450px;
+  }
+
+  .why-doctor-image {
+    max-height: 450px;
+  }
+
+  .why-doctor-blue-shape {
+    left: -45px;
+  }
+
+  .why-heading-area h2 {
+    font-size: 39px;
+  }
+
+  .why-features-grid {
+    gap: 12px;
+  }
+
+  .why-feature-card {
+    min-height: 135px;
+    padding: 13px;
+    gap: 12px;
+  }
+
+  .why-feature-icon {
+    width: 57px;
+    height: 57px;
+  }
+
+  .why-feature-icon svg {
+    width: 29px;
+    height: 29px;
+  }
+
+  .why-feature-text h3 {
+    font-size: 15px;
+  }
+
+  .why-feature-text p {
+    font-size: 13px;
+  }
+}
+
+/* =========================================
+   SMALL TABLET
+========================================= */
+
+@media (max-width: 760px) {
+  .why-choose-container {
+    width: 92%;
+    grid-template-columns: 1fr;
+    gap: 25px;
+  }
+
+  .why-doctor-area {
+    min-height: 420px;
+    max-width: 500px;
+    width: 100%;
+    margin: 0 auto;
+  }
+
+  .why-doctor-blue-shape {
+    left: 0;
+    width: 100%;
+  }
+
+  .why-doctor-image {
+    max-height: 420px;
+  }
+
+  .why-doctor-green-shape {
+    left: 0;
+  }
+
+  .why-content {
+    padding: 0;
+  }
+
+  .why-heading-area h2 {
+    font-size: 40px;
+  }
+
+  .why-features-grid {
+    gap: 14px;
+  }
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 520px) {
+  .why-choose-section {
+    padding: 20px 0;
+  }
+
+  .why-choose-container {
+    width: 92%;
+    gap: 23px;
+  }
+
+  .why-doctor-area {
+    min-height: 340px;
+  }
+
+  .why-doctor-blue-shape {
+    top: 4%;
+    bottom: 4%;
+    border-radius: 45% 45% 12% 0;
+  }
+
+  .why-doctor-image {
+    max-height: 340px;
+  }
+
+  .why-knee-decoration {
+    width: 80px;
+    height: 80px;
+    left: 5px;
+  }
+
+  .why-knee-decoration svg {
+    width: 55px;
+    height: 55px;
+  }
+
+  .why-doctor-green-shape {
+    height: 45px;
+    border-bottom-width: 8px;
+  }
+
+  .why-section-label {
+    font-size: 12px;
+    padding: 6px 15px 6px 7px;
+    margin-bottom: 17px;
+  }
+
+  .why-label-icon {
+    width: 34px;
+    height: 34px;
+  }
+
+  .why-heading-area h2 {
+    font-size: 34px;
+    line-height: 1.2;
+  }
+
+  .why-intro-description {
+    font-size: 14px;
+    line-height: 1.65;
+  }
+
+  .why-heading-area {
+    margin-bottom: 20px;
+  }
+
+  .why-features-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  .why-feature-card {
+    min-height: 112px;
+    padding: 15px;
+    gap: 15px;
+    border-radius: 19px;
+  }
+
+  .why-feature-icon {
+    width: 62px;
+    height: 62px;
+  }
+
+  .why-feature-icon svg {
+    width: 30px;
+    height: 30px;
+  }
+
+  .why-feature-text h3 {
+    font-size: 15px;
+  }
+
+  .why-feature-text p {
+    font-size: 13px;
+  }
+}
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 360px) {
+  .why-doctor-area {
+    min-height: 290px;
+  }
+
+  .why-doctor-image {
+    max-height: 290px;
+  }
+
+  .why-heading-area h2 {
+    font-size: 30px;
+  }
+
+  .why-feature-card {
+    padding: 12px;
+  }
+}
+
+/* =========================================
+   REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .why-feature-card {
+    transition: none;
+  }
+}

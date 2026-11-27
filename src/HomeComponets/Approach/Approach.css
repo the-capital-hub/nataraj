@@ -1,0 +1,514 @@
+
+/* =========================================
+   APPROACH SECTION
+========================================= */
+
+.approach-section {
+  position: relative;
+  isolation: isolate;
+  width: 100%;
+  padding: 25px 0;
+  overflow: hidden;
+
+  background-color: #f1f9ff;
+  background-image: url("../../assets/home/appbg.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.approach-container {
+  position: relative;
+  z-index: 2;
+
+  width: min(95%, 1500px);
+  margin: 0 auto;
+}
+
+/* =========================================
+   BACKGROUND SHAPES
+========================================= */
+
+.approach-background-shape {
+  position: absolute;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.approach-shape-top {
+  width: 430px;
+  height: 150px;
+  top: -95px;
+  left: 5%;
+
+  background: rgba(164, 218, 248, 0.22);
+  border-radius: 50%;
+  transform: rotate(-15deg);
+}
+
+.approach-shape-bottom {
+  width: 500px;
+  height: 130px;
+  right: -5%;
+  bottom: -85px;
+
+  background: rgba(164, 218, 248, 0.25);
+  border-radius: 50%;
+  transform: rotate(12deg);
+}
+
+/* =========================================
+   SECTION HEADING
+========================================= */
+
+.approach-heading {
+  max-width: 950px;
+  margin: 0 auto 27px;
+  text-align: center;
+}
+
+.approach-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 11px;
+
+  padding: 7px 20px 7px 9px;
+  margin-bottom: 14px;
+
+  color: #075b9b;
+  background: #dff2ff;
+  border: 1px solid #cce8fa;
+  border-radius: 50px;
+
+  font-size: 14px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.approach-label-icon {
+  width: 39px;
+  height: 39px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  color: #0876b9;
+  background: #ffffff;
+  border-radius: 50%;
+}
+
+.approach-heading h2 {
+  margin: 0;
+
+  color: #102f60;
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: clamp(35px, 4vw, 53px);
+  font-weight: 700;
+  line-height: 1.2;
+  letter-spacing: -0.7px;
+}
+
+.approach-heading h2 span {
+  position: relative;
+  display: inline-block;
+  color: #39852d;
+}
+
+.approach-heading h2 span::after {
+  content: "";
+  position: absolute;
+
+  left: 5%;
+  bottom: -7px;
+
+  width: 90%;
+  height: 4px;
+
+  background: #80ba43;
+  border-radius: 50%;
+  transform: rotate(-2deg);
+}
+
+.approach-heading p {
+  max-width: 850px;
+  margin: 15px auto 0;
+
+  color: #4b596b;
+  font-size: 16px;
+  line-height: 1.65;
+}
+
+/* =========================================
+   APPROACH GRID
+========================================= */
+
+.approach-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  align-items: stretch;
+  gap: 23px;
+}
+
+/* =========================================
+   APPROACH CARD
+========================================= */
+
+.approach-card {
+  position: relative;
+  min-width: 0;
+  overflow: visible;
+
+  display: flex;
+  flex-direction: column;
+
+  background: rgba(255, 255, 255, 0.96);
+  border: 1px solid #e1edf7;
+  border-radius: 25px;
+
+  box-shadow: 0 9px 25px rgba(35, 92, 132, 0.1);
+
+  transition:
+    box-shadow 0.3s ease,
+    border-color 0.3s ease;
+}
+
+.approach-card:hover {
+  border-color: #c9e4f6;
+  box-shadow: 0 16px 32px rgba(35, 92, 132, 0.15);
+}
+
+/* =========================================
+   CARD IMAGE
+========================================= */
+
+.approach-card-image {
+  position: relative;
+  height: 215px;
+  overflow: hidden;
+
+  background: #d9effc;
+  border-radius: 24px 24px 0 0;
+}
+
+.approach-card-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+  object-position: center;
+
+  transition: transform 0.65s ease;
+}
+
+.approach-card:hover .approach-card-image img {
+  transform: scale(1.06);
+}
+
+.approach-image-overlay {
+  position: absolute;
+  inset: 0;
+
+  background: linear-gradient(
+    180deg,
+    rgba(5, 52, 88, 0.05),
+    rgba(5, 52, 88, 0.16)
+  );
+}
+
+/* STEP NUMBER */
+
+.approach-step-number {
+  position: absolute;
+  top: 0;
+  left: 0;
+
+  min-width: 76px;
+  height: 57px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  color: #ffffff;
+  background: linear-gradient(120deg, #087bb9, #16a6c8);
+  border-radius: 0 0 27px 0;
+
+  font-size: 25px;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+}
+
+/* =========================================
+   CARD CONTENT
+========================================= */
+
+.approach-card-content {
+  position: relative;
+  flex: 1;
+
+  padding: 15px 17px 23px;
+  background: #ffffff;
+  border-radius: 0 0 24px 24px;
+}
+
+/* CARD HEADING */
+
+.approach-card-heading {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+
+  min-height: 58px;
+  margin-bottom: 11px;
+}
+
+.approach-card-icon {
+  width: 61px;
+  height: 61px;
+  flex-shrink: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  color: #087bb9;
+  background: #e4f5ff;
+  border-radius: 50%;
+}
+
+.approach-card-heading h3 {
+  margin: 0;
+
+  color: #102f60;
+  font-size: 19px;
+  font-weight: 800;
+  line-height: 1.3;
+}
+
+/* DESCRIPTION */
+
+.approach-card-content p {
+  margin: 0;
+
+  color: #4b596b;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+/* GREEN ACCENT */
+
+.approach-card-accent {
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+
+  width: 120px;
+  height: 5px;
+
+  background: #80ba43;
+  border-radius: 50px 50px 0 0;
+  transform: translateX(-50%);
+}
+
+/* =========================================
+   CONNECTING ARROWS
+========================================= */
+
+.approach-connector {
+  position: absolute;
+  z-index: 4;
+  top: 205px;
+  right: -24px;
+
+  width: 49px;
+  height: 49px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  color: #075b96;
+  background: #ffffff;
+  border: 4px solid #e6f5ff;
+  border-radius: 50%;
+
+  box-shadow: 0 4px 12px rgba(35, 92, 132, 0.12);
+}
+
+/* =========================================
+   LARGE DESKTOP
+========================================= */
+
+@media (min-width: 1400px) {
+  .approach-grid {
+    gap: 25px;
+  }
+
+  .approach-card-image {
+    height: 225px;
+  }
+
+  .approach-card-content {
+    padding: 16px 19px 24px;
+  }
+
+  .approach-card-heading h3 {
+    font-size: 20px;
+  }
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 1100px) {
+  .approach-container {
+    width: 92%;
+  }
+
+  .approach-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 22px;
+    row-gap: 22px;
+  }
+
+  .approach-card-image {
+    height: 200px;
+  }
+
+  .approach-connector {
+    display: none;
+  }
+
+  .approach-card-heading h3 {
+    font-size: 18px;
+  }
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 600px) {
+  .approach-section {
+    padding: 20px 0;
+    background-position: center;
+  }
+
+  .approach-container {
+    width: 92%;
+  }
+
+  .approach-heading {
+    margin-bottom: 20px;
+  }
+
+  .approach-label {
+    gap: 9px;
+    padding: 6px 14px 6px 7px;
+    margin-bottom: 13px;
+    font-size: 12px;
+  }
+
+  .approach-label-icon {
+    width: 34px;
+    height: 34px;
+  }
+
+  .approach-heading h2 {
+    font-size: 32px;
+    line-height: 1.2;
+  }
+
+  .approach-heading p {
+    font-size: 14px;
+    line-height: 1.6;
+    margin-top: 12px;
+  }
+
+  .approach-grid {
+    grid-template-columns: 1fr;
+    gap: 16px;
+  }
+
+  .approach-card {
+    border-radius: 19px;
+  }
+
+  .approach-card-image {
+    height: 190px;
+    border-radius: 18px 18px 0 0;
+  }
+
+  .approach-step-number {
+    min-width: 66px;
+    height: 49px;
+    font-size: 21px;
+  }
+
+  .approach-card-content {
+    padding: 13px 15px 20px;
+    border-radius: 0 0 18px 18px;
+  }
+
+  .approach-card-heading {
+    gap: 11px;
+    min-height: 51px;
+    margin-bottom: 9px;
+  }
+
+  .approach-card-icon {
+    width: 50px;
+    height: 50px;
+  }
+
+  .approach-card-icon svg {
+    width: 23px;
+    height: 23px;
+  }
+
+  .approach-card-heading h3 {
+    font-size: 17px;
+  }
+
+  .approach-card-content p {
+    font-size: 13px;
+    line-height: 1.55;
+  }
+
+  .approach-card-accent {
+    width: 95px;
+    height: 4px;
+  }
+}
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 360px) {
+  .approach-heading h2 {
+    font-size: 28px;
+  }
+
+  .approach-card-image {
+    height: 170px;
+  }
+
+  .approach-card-heading h3 {
+    font-size: 15px;
+  }
+}
+
+/* =========================================
+   ACCESSIBILITY
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .approach-card,
+  .approach-card-image img {
+    transition: none;
+  }
+}

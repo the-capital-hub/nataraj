@@ -1,0 +1,585 @@
+
+/* =========================================
+   VIDEOS SECTION
+========================================= */
+
+.videos-section {
+  position: relative;
+  isolation: isolate;
+  width: 100%;
+  padding: 25px 0;
+  overflow: hidden;
+
+  background-color: #f0f9ff;
+  background-image: url("../../assets/home/videobg.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.videos-container {
+  position: relative;
+  z-index: 2;
+
+  width: min(94%, 1450px);
+  margin: 0 auto;
+}
+
+/* =========================================
+   BACKGROUND SHAPES
+========================================= */
+
+.videos-background-shape {
+  position: absolute;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.videos-shape-top {
+  top: -100px;
+  left: -100px;
+
+  width: 400px;
+  height: 250px;
+
+  background: rgba(151, 211, 245, 0.2);
+  border-radius: 50%;
+  filter: blur(25px);
+}
+
+.videos-shape-bottom {
+  right: -100px;
+  bottom: -110px;
+
+  width: 500px;
+  height: 230px;
+
+  background: rgba(151, 211, 245, 0.25);
+  border-radius: 50%;
+  filter: blur(25px);
+}
+
+/* =========================================
+   SECTION HEADING
+========================================= */
+
+.videos-heading {
+  max-width: 950px;
+  margin: 0 auto 28px;
+  text-align: center;
+}
+
+.videos-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 11px;
+
+  padding: 7px 21px 7px 9px;
+  margin-bottom: 13px;
+
+  color: #075b9b;
+  background: #e2f3ff;
+  border: 1px solid #cce8fa;
+  border-radius: 50px;
+
+  font-size: 14px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.videos-label-icon {
+  width: 39px;
+  height: 39px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  color: #ffffff;
+  background: #087bb9;
+  border-radius: 50%;
+}
+
+.videos-heading h2 {
+  margin: 0;
+
+  color: #102f60;
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: clamp(38px, 4.3vw, 57px);
+  font-weight: 700;
+  line-height: 1.16;
+  letter-spacing: -0.7px;
+}
+
+.videos-heading h2 span {
+  position: relative;
+  display: inline-block;
+  color: #39852d;
+}
+
+.videos-heading h2 span::after {
+  content: "";
+  position: absolute;
+
+  left: 5%;
+  bottom: -7px;
+
+  width: 90%;
+  height: 4px;
+
+  background: #80ba43;
+  border-radius: 50%;
+  transform: rotate(-2deg);
+}
+
+.videos-heading p {
+  max-width: 850px;
+  margin: 17px auto 0;
+
+  color: #263e60;
+  font-size: 16px;
+  line-height: 1.65;
+}
+
+/* =========================================
+   VIDEO GRID
+========================================= */
+
+.videos-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  align-items: stretch;
+  gap: 24px;
+}
+
+/* =========================================
+   VIDEO CARD
+========================================= */
+
+.video-card {
+  position: relative;
+  min-width: 0;
+
+  display: flex;
+  flex-direction: column;
+
+  overflow: hidden;
+
+  color: inherit;
+  text-decoration: none;
+
+  background: #ffffff;
+  border: 1px solid #e1edf6;
+  border-bottom: 5px solid #39852d;
+  border-radius: 23px;
+
+  box-shadow: 0 10px 27px rgba(35, 92, 132, 0.11);
+
+  transition:
+    box-shadow 0.35s ease,
+    border-color 0.35s ease;
+}
+
+.video-card:hover {
+  border-bottom-color: #80ba43;
+  box-shadow: 0 17px 35px rgba(35, 92, 132, 0.17);
+}
+
+/* =========================================
+   VIDEO THUMBNAIL
+========================================= */
+
+.video-thumbnail {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+
+  background: #d9edf9;
+  border-radius: 20px 20px 0 0;
+}
+
+.video-thumbnail img {
+  display: block;
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+  object-position: center;
+
+  transition: transform 0.65s ease;
+}
+
+.video-card:hover .video-thumbnail img {
+  transform: scale(1.06);
+}
+
+.video-thumbnail-overlay {
+  position: absolute;
+  inset: 0;
+
+  background: linear-gradient(
+    180deg,
+    rgba(5, 40, 72, 0.04),
+    rgba(5, 40, 72, 0.24)
+  );
+}
+
+/* =========================================
+   VIDEO NUMBER
+========================================= */
+
+.video-card-number {
+  position: absolute;
+  top: 13px;
+  left: 14px;
+
+  min-width: 67px;
+  padding: 8px 13px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  color: #ffffff;
+  background: rgba(5, 65, 111, 0.94);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  border-radius: 40px;
+
+  font-size: 16px;
+  font-weight: 800;
+}
+
+/* =========================================
+   PLAY BUTTON
+========================================= */
+
+.video-play-button {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+
+  width: 70px;
+  height: 70px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  color: #0876b9;
+  background: #ffffff;
+  border: 4px solid rgba(255, 255, 255, 0.45);
+  border-radius: 50%;
+
+  transform: translate(-50%, -50%);
+
+  box-shadow: 0 7px 22px rgba(0, 0, 0, 0.19);
+
+  transition:
+    color 0.3s ease,
+    background 0.3s ease,
+    transform 0.3s ease;
+}
+
+.video-card:hover .video-play-button {
+  color: #ffffff;
+  background: #087bb9;
+  transform: translate(-50%, -50%) scale(1.1);
+}
+
+/* =========================================
+   CARD CONTENT
+========================================= */
+
+.video-card-content {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+
+  padding: 15px 20px 20px;
+}
+
+/* CATEGORY */
+
+.video-card-category {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+
+  color: #0876b9;
+  font-size: 14px;
+  font-weight: 800;
+  letter-spacing: 0.7px;
+}
+
+/* TITLE */
+
+.video-card-content h3 {
+  margin: 10px 0 7px;
+
+  color: #102f60;
+  font-size: 20px;
+  font-weight: 800;
+  line-height: 1.35;
+}
+
+/* DESCRIPTION */
+
+.video-card-content p {
+  margin: 0 0 14px;
+
+  color: #435574;
+  font-size: 14px;
+  line-height: 1.55;
+}
+
+/* WATCH LINK */
+
+.video-watch-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+
+  margin-top: auto;
+
+  color: #0876b9;
+  font-size: 14px;
+  font-weight: 800;
+
+  transition:
+    color 0.3s ease,
+    gap 0.3s ease;
+}
+
+.video-card:hover .video-watch-link {
+  color: #39852d;
+  gap: 13px;
+}
+
+/* =========================================
+   YOUTUBE CHANNEL BUTTON
+========================================= */
+
+.videos-footer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  margin-top: 26px;
+}
+
+.videos-channel-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 13px;
+
+  min-height: 59px;
+  padding: 9px 25px;
+
+  color: #ffffff;
+  background: linear-gradient(110deg, #398b16, #26720d);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 50px;
+
+  font-size: 16px;
+  font-weight: 800;
+  text-decoration: none;
+
+  box-shadow: 0 9px 22px rgba(42, 121, 18, 0.22);
+
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.videos-channel-button:hover {
+  color: #ffffff;
+  transform: translateY(-3px);
+  box-shadow: 0 14px 27px rgba(42, 121, 18, 0.29);
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 1000px) {
+  .videos-container {
+    width: 92%;
+  }
+
+  .videos-grid {
+    gap: 16px;
+  }
+
+  .video-card-content {
+    padding: 14px 15px 18px;
+  }
+
+  .video-card-content h3 {
+    font-size: 17px;
+  }
+
+  .video-card-content p {
+    font-size: 13px;
+  }
+
+  .video-play-button {
+    width: 59px;
+    height: 59px;
+  }
+}
+
+/* =========================================
+   SMALL TABLET
+========================================= */
+
+@media (max-width: 760px) {
+  .videos-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 17px;
+  }
+
+  .videos-heading h2 {
+    font-size: 40px;
+  }
+
+  .video-card:last-child {
+    grid-column: 1 / -1;
+    width: calc(50% - 9px);
+    justify-self: center;
+  }
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 520px) {
+  .videos-section {
+    padding: 20px 0;
+  }
+
+  .videos-container {
+    width: 92%;
+  }
+
+  .videos-heading {
+    margin-bottom: 20px;
+  }
+
+  .videos-label {
+    gap: 8px;
+    padding: 6px 14px 6px 7px;
+    font-size: 12px;
+  }
+
+  .videos-label-icon {
+    width: 34px;
+    height: 34px;
+  }
+
+  .videos-heading h2 {
+    font-size: 32px;
+    line-height: 1.2;
+  }
+
+  .videos-heading p {
+    margin-top: 13px;
+    font-size: 14px;
+    line-height: 1.6;
+  }
+
+  .videos-grid {
+    grid-template-columns: 1fr;
+    gap: 17px;
+  }
+
+  .video-card:last-child {
+    grid-column: auto;
+    width: 100%;
+  }
+
+  .video-card {
+    border-radius: 18px;
+  }
+
+  .video-thumbnail {
+    border-radius: 17px 17px 0 0;
+  }
+
+  .video-play-button {
+    width: 57px;
+    height: 57px;
+  }
+
+  .video-card-content {
+    padding: 13px 15px 18px;
+  }
+
+  .video-card-content h3 {
+    font-size: 18px;
+  }
+
+  .video-card-content p {
+    font-size: 13px;
+  }
+
+  .videos-footer {
+    margin-top: 20px;
+  }
+
+  .videos-channel-button {
+    min-height: 52px;
+    gap: 9px;
+    padding: 8px 17px;
+    font-size: 13px;
+  }
+
+  .videos-channel-button svg {
+    width: 20px;
+    height: 20px;
+  }
+}
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 360px) {
+  .videos-heading h2 {
+    font-size: 28px;
+  }
+
+  .video-card-content h3 {
+    font-size: 16px;
+  }
+
+  .videos-channel-button {
+    font-size: 12px;
+  }
+}
+
+/* =========================================
+   ACCESSIBILITY
+========================================= */
+
+.video-card:focus-visible,
+.videos-channel-button:focus-visible {
+  outline: 3px solid #80ba43;
+  outline-offset: 4px;
+}
+
+/* =========================================
+   REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .video-card,
+  .video-thumbnail img,
+  .video-play-button,
+  .video-watch-link,
+  .videos-channel-button {
+    transition: none;
+  }
+}

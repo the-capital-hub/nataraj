@@ -1,0 +1,561 @@
+
+/* =========================================
+   DR. NATARAJ H.M
+   GLOBAL DESIGN SYSTEM
+========================================= */
+
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
+
+/* =========================================
+   01. ROOT VARIABLES
+========================================= */
+
+:root {
+  /* Brand Colors */
+
+  --primary: #1859A6;
+  --primary-dark: #12457F;
+  --primary-light: #EAF3FC;
+
+  --secondary: #00A9E8;
+  --secondary-light: #E8F8FE;
+
+  --accent: #00A95C;
+  --accent-light: #E9F8F0;
+
+  --highlight: #8BC53F;
+
+  /* Background Colors */
+
+  --white: #FFFFFF;
+  --background: #FFFFFF;
+  --surface: #F2F8FC;
+  --surface-blue: #EAF3FC;
+
+  /* Text Colors */
+
+  --text-primary: #163247;
+  --text-secondary: #64748B;
+  --text-light: #94A3B8;
+
+  /* Typography */
+
+  --font-heading: 'Manrope', sans-serif;
+  --font-body: 'DM Sans', sans-serif;
+
+  /* Font Sizes */
+
+  --text-xs: 12px;
+  --text-sm: 14px;
+  --text-base: 16px;
+  --text-lg: 18px;
+  --text-xl: 22px;
+  --heading-sm: 28px;
+  --heading-md: 36px;
+  --heading-lg: 48px;
+  --heading-xl: 60px;
+
+  /* Layout */
+
+  --container-width: 1280px;
+  --container-padding: 24px;
+
+  /* Spacing */
+
+  --section-padding: 24px;
+  --card-padding: 20px;
+
+  /* Border Radius */
+
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-xl: 28px;
+  --radius-full: 999px;
+
+  /* Shadows */
+
+  --shadow-sm: 0 4px 15px rgba(22, 50, 71, 0.06);
+  --shadow-md: 0 10px 30px rgba(22, 50, 71, 0.09);
+  --shadow-lg: 0 18px 45px rgba(22, 50, 71, 0.12);
+
+  /* Transitions */
+
+  --transition-fast: 0.25s ease;
+  --transition-normal: 0.4s ease;
+  --transition-smooth: 0.7s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* =========================================
+   02. RESET
+========================================= */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 100px;
+}
+
+body {
+  width: 100%;
+  min-height: 100vh;
+
+  font-family: var(--font-body);
+  font-size: var(--text-base);
+  font-weight: 400;
+  line-height: 1.65;
+
+  color: var(--text-primary);
+  background: var(--background);
+
+  overflow-x: hidden;
+
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+body,
+button,
+input,
+textarea,
+select {
+  font-family: var(--font-body);
+}
+
+button,
+input,
+textarea,
+select {
+  font-size: inherit;
+}
+
+button {
+  cursor: pointer;
+  border: none;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+img,
+video,
+svg {
+  max-width: 100%;
+}
+
+img {
+  display: block;
+  height: auto;
+}
+
+ul,
+ol {
+  list-style: none;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-heading);
+  color: var(--text-primary);
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+/* =========================================
+   03. TYPOGRAPHY
+========================================= */
+
+h1 {
+  font-size: var(--heading-xl);
+}
+
+h2 {
+  font-size: var(--heading-lg);
+}
+
+h3 {
+  font-size: var(--heading-md);
+}
+
+h4 {
+  font-size: var(--heading-sm);
+}
+
+p {
+  font-size: var(--text-base);
+  color: var(--text-secondary);
+  line-height: 1.7;
+}
+
+small {
+  font-size: var(--text-xs);
+}
+
+.text-primary {
+  color: var(--primary);
+}
+
+.text-secondary {
+  color: var(--text-secondary);
+}
+
+.text-accent {
+  color: var(--accent);
+}
+
+.text-center {
+  text-align: center;
+}
+
+/* =========================================
+   04. CONTAINER SYSTEM
+========================================= */
+
+.container {
+  width: min(
+    calc(100% - 48px),
+    var(--container-width)
+  );
+
+  margin-inline: auto;
+}
+
+.container-fluid {
+  width: 100%;
+  padding-inline: 24px;
+}
+
+.section {
+  width: 100%;
+  padding-block: var(--section-padding);
+}
+
+.section-light {
+  background: var(--surface);
+}
+
+.section-blue {
+  background: var(--primary-light);
+}
+
+/* =========================================
+   05. SECTION HEADINGS
+========================================= */
+
+.section-heading {
+  max-width: 760px;
+  margin: 0 auto 20px;
+  text-align: center;
+}
+
+.section-heading h2 {
+  margin-bottom: 12px;
+}
+
+.section-heading p {
+  max-width: 650px;
+  margin-inline: auto;
+}
+
+.section-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+
+  padding: 8px 14px;
+
+  border-radius: var(--radius-full);
+
+  background: var(--secondary-light);
+  color: var(--primary);
+
+  font-size: var(--text-sm);
+  font-weight: 700;
+
+  margin-bottom: 12px;
+}
+
+/* =========================================
+   06. BUTTON SYSTEM
+========================================= */
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+
+  min-height: 48px;
+  padding: 12px 22px;
+
+  border-radius: var(--radius-full);
+
+  font-size: var(--text-sm);
+  font-weight: 700;
+
+  transition: var(--transition-normal);
+}
+
+.btn-primary {
+  background: var(--primary);
+  color: var(--white);
+}
+
+.btn-primary:hover {
+  background: var(--primary-dark);
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-md);
+}
+
+.btn-secondary {
+  background: var(--secondary);
+  color: var(--white);
+}
+
+.btn-secondary:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-md);
+}
+
+.btn-outline {
+  border: 1px solid var(--primary);
+  color: var(--primary);
+  background: transparent;
+}
+
+.btn-outline:hover {
+  background: var(--primary);
+  color: var(--white);
+}
+
+/* =========================================
+   07. CARD SYSTEM
+========================================= */
+
+.card {
+  background: var(--white);
+
+  border: 1px solid rgba(22, 50, 71, 0.07);
+
+  border-radius: var(--radius-lg);
+
+  padding: var(--card-padding);
+
+  box-shadow: var(--shadow-sm);
+
+  transition: var(--transition-normal);
+}
+
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow-md);
+}
+
+/* =========================================
+   08. GRID SYSTEM
+========================================= */
+
+.grid-2 {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 24px;
+}
+
+.grid-3 {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.grid-4 {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 20px;
+}
+
+/* =========================================
+   09. SCROLL ANIMATION SUPPORT
+========================================= */
+
+.reveal-hidden {
+  opacity: 0;
+  transform: translateY(35px);
+}
+
+.reveal-visible {
+  opacity: 1;
+  transform: translateY(0);
+
+  transition:
+    opacity 0.8s ease,
+    transform 0.8s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.image-reveal {
+  overflow: hidden;
+}
+
+.image-reveal img {
+  transition: transform 0.8s ease;
+}
+
+.image-reveal:hover img {
+  transform: scale(1.04);
+}
+
+/* =========================================
+   10. IMAGE SYSTEM
+========================================= */
+
+.image-cover {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.image-contain {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+/* =========================================
+   11. FORM ELEMENTS
+========================================= */
+
+input,
+textarea,
+select {
+  width: 100%;
+  min-height: 48px;
+
+  padding: 12px 14px;
+
+  border: 1px solid #DCE5EC;
+  border-radius: var(--radius-sm);
+
+  background: var(--white);
+  color: var(--text-primary);
+
+  outline: none;
+
+  transition: var(--transition-fast);
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+  border-color: var(--secondary);
+  box-shadow: 0 0 0 3px rgba(0, 169, 232, 0.12);
+}
+
+textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+/* =========================================
+   12. SCROLLBAR
+========================================= */
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--surface);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--primary);
+  border-radius: var(--radius-full);
+}
+
+/* =========================================
+   13. RESPONSIVE DESIGN
+========================================= */
+
+@media (max-width: 1024px) {
+  :root {
+    --heading-xl: 48px;
+    --heading-lg: 38px;
+    --heading-md: 30px;
+  }
+
+  .grid-4 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  :root {
+    --heading-xl: 38px;
+    --heading-lg: 32px;
+    --heading-md: 26px;
+    --heading-sm: 23px;
+
+    --container-padding: 14px;
+    --section-padding: 20px;
+  }
+
+  .container {
+    width: calc(100% - 28px);
+  }
+
+  .grid-2,
+  .grid-3,
+  .grid-4 {
+    grid-template-columns: 1fr;
+  }
+
+  .section-heading {
+    margin-bottom: 18px;
+  }
+}
+
+@media (max-width: 480px) {
+  :root {
+    --heading-xl: 34px;
+    --heading-lg: 28px;
+    --heading-md: 24px;
+  }
+
+  .btn {
+    min-height: 46px;
+    padding: 12px 18px;
+  }
+
+  .card {
+    padding: 16px;
+  }
+}
+
+/* =========================================
+   14. ACCESSIBILITY
+========================================= */
+
+:focus-visible {
+  outline: 3px solid var(--secondary);
+  outline-offset: 3px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    scroll-behavior: auto !important;
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

@@ -1,0 +1,636 @@
+
+/* =========================================
+   APPOINTMENT CTA SECTION
+========================================= */
+
+.appointment-cta-section {
+  position: relative;
+  isolation: isolate;
+  width: 100%;
+  padding: 25px 0;
+  overflow: hidden;
+
+  background-color: #eaf7ff;
+  background-image: url('../../assets/home/appointment-bg.png');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+/* MAIN CONTAINER */
+
+.appointment-cta-container {
+  position: relative;
+  z-index: 2;
+
+  width: min(94%, 1500px);
+  min-height: 570px;
+  margin: 0 auto;
+
+  display: grid;
+  grid-template-columns: minmax(0, 1.1fr) minmax(380px, 0.9fr);
+  align-items: center;
+  gap: 25px;
+}
+
+/* =========================================
+   LEFT CONTENT
+========================================= */
+
+.appointment-cta-content {
+  position: relative;
+  z-index: 3;
+
+  width: 100%;
+  max-width: 780px;
+  min-width: 0;
+  padding: 12px 0;
+}
+
+/* LABEL */
+
+.appointment-cta-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+
+  padding: 7px 21px 7px 9px;
+  margin-bottom: 23px;
+
+  color: #0875b5;
+  background: #dff2ff;
+  border: 1px solid #cce8fa;
+  border-radius: 50px;
+
+  font-size: 15px;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.appointment-label-icon {
+  width: 40px;
+  height: 40px;
+  flex-shrink: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  color: #0878bb;
+  background: #ffffff;
+  border-radius: 50%;
+}
+
+/* HEADING */
+
+.appointment-cta-content h2 {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+
+  margin: 0;
+
+  color: #102f60;
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: clamp(42px, 4.5vw, 68px);
+  font-weight: 700;
+  line-height: 1.08;
+  letter-spacing: -1.1px;
+}
+
+.appointment-heading-main {
+  display: block;
+  color: #102f60;
+}
+
+.appointment-heading-name {
+  position: relative;
+  display: inline-block;
+
+  margin-top: 5px;
+
+  color: #39852d;
+}
+
+/* GREEN HEADING LINE */
+
+.appointment-heading-line {
+  width: 330px;
+  height: 5px;
+  margin: 14px 0 20px 40px;
+
+  background: #80ba43;
+  border-radius: 50%;
+  transform: rotate(-2deg);
+}
+
+/* DESCRIPTION */
+
+.appointment-cta-description {
+  max-width: 760px;
+  margin: 0 0 27px;
+
+  color: #46536e;
+  font-size: 17px;
+  line-height: 1.7;
+}
+
+/* =========================================
+   ACTION BUTTONS
+========================================= */
+
+.appointment-cta-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 22px;
+}
+
+/* BOOK APPOINTMENT BUTTON */
+
+.appointment-book-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 13px;
+
+  min-height: 61px;
+  padding: 8px 10px 8px 22px;
+
+  color: #ffffff;
+  background: linear-gradient(110deg, #087bb9, #064d85);
+  border-radius: 50px;
+
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: 800;
+  white-space: nowrap;
+
+  box-shadow: 0 9px 23px rgba(5, 83, 137, 0.2);
+
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.appointment-book-button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 13px 27px rgba(5, 83, 137, 0.27);
+}
+
+.appointment-button-arrow {
+  width: 43px;
+  height: 43px;
+  flex-shrink: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  color: #075b96;
+  background: #ffffff;
+  border-radius: 50%;
+
+  transition: transform 0.3s ease;
+}
+
+.appointment-book-button:hover .appointment-button-arrow {
+  transform: translateX(4px);
+}
+
+/* CONTACT LINK */
+
+.appointment-contact-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 13px;
+
+  min-height: 55px;
+  padding-left: 22px;
+
+  border-left: 2px solid #a9c7df;
+
+  color: #102f60;
+  text-decoration: none;
+}
+
+.appointment-phone-icon {
+  width: 53px;
+  height: 53px;
+  flex-shrink: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  color: #0878bb;
+  background: #dff2ff;
+  border-radius: 50%;
+
+  transition:
+    color 0.3s ease,
+    background 0.3s ease;
+}
+
+.appointment-contact-link:hover .appointment-phone-icon {
+  color: #ffffff;
+  background: #0878bb;
+}
+
+.appointment-contact-text {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+}
+
+.appointment-contact-text small {
+  color: #52627b;
+  font-size: 14px;
+  font-weight: 650;
+}
+
+.appointment-contact-text strong {
+  color: #102f60;
+  font-size: 17px;
+  font-weight: 800;
+}
+
+/* =========================================
+   RIGHT DOCTOR VISUAL
+========================================= */
+
+.appointment-cta-visual {
+  position: relative;
+  align-self: stretch;
+
+  width: 100%;
+  min-width: 0;
+  min-height: 570px;
+
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+
+  overflow: hidden;
+}
+
+/* DOCTOR BACKGROUND IMAGE */
+
+.appointment-doctor-background {
+  position: absolute;
+  z-index: 0;
+
+  inset: 7% 0 0 0;
+
+  background-color: #b9e5f8;
+  background-image: url("../../assets/home/appointment-bg.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+
+  border-radius: 48% 48% 12% 0;
+}
+
+/* MEDICAL ECG DECORATION */
+
+.appointment-medical-decoration {
+  position: absolute;
+  top: 31%;
+  left: 9%;
+
+  width: 115px;
+  height: 115px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  color: rgba(255, 255, 255, 0.7);
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  border-radius: 50%;
+}
+
+/* MEDICAL CROSS */
+
+.appointment-medical-cross {
+  position: absolute;
+  top: 12%;
+  right: 9%;
+
+  width: 65px;
+  height: 65px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  color: #42a6d0;
+  background: rgba(255, 255, 255, 0.5);
+  border: 1px solid rgba(255, 255, 255, 0.7);
+  border-radius: 20px;
+
+  font-size: 42px;
+  font-weight: 500;
+}
+
+/* GREEN CURVE */
+
+.appointment-green-curve {
+  position: absolute;
+  z-index: 1;
+
+  top: 4%;
+  right: -9%;
+
+  width: 105%;
+  height: 88%;
+
+  border: 7px solid transparent;
+  border-radius: 50%;
+
+  transform: rotate(-39deg);
+  pointer-events: none;
+}
+
+/* DOCTOR IMAGE */
+
+.appointment-doctor-image {
+  position: relative;
+  z-index: 2;
+
+  display: block;
+
+  width: 100%;
+  max-width: 570px;
+  height: 100%;
+  max-height: 570px;
+
+  object-fit: contain;
+  object-position: center bottom;
+}
+
+/* =========================================
+   LARGE DESKTOP
+========================================= */
+
+@media (min-width: 1400px) {
+  .appointment-cta-container {
+    gap: 35px;
+  }
+
+  .appointment-cta-content h2 {
+    font-size: 68px;
+  }
+
+  .appointment-cta-visual {
+    min-height: 600px;
+  }
+
+  .appointment-doctor-image {
+    max-height: 600px;
+  }
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 1100px) {
+  .appointment-cta-container {
+    grid-template-columns: minmax(0, 1fr) minmax(280px, 0.8fr);
+    gap: 15px;
+    min-height: 470px;
+  }
+
+  .appointment-cta-content h2 {
+    font-size: 45px;
+  }
+
+  .appointment-cta-description {
+    font-size: 15px;
+  }
+
+  .appointment-cta-actions {
+    gap: 14px;
+  }
+
+  .appointment-book-button {
+    min-height: 55px;
+    padding-left: 16px;
+    font-size: 14px;
+  }
+
+  .appointment-button-arrow {
+    width: 39px;
+    height: 39px;
+  }
+
+  .appointment-contact-link {
+    padding-left: 14px;
+    gap: 9px;
+  }
+
+  .appointment-contact-text strong {
+    font-size: 14px;
+  }
+
+  .appointment-cta-visual {
+    min-height: 470px;
+  }
+
+  .appointment-doctor-image {
+    max-height: 470px;
+  }
+}
+
+/* =========================================
+   SMALL TABLET
+========================================= */
+
+@media (max-width: 760px) {
+  .appointment-cta-container {
+    width: 92%;
+    min-height: auto;
+
+    grid-template-columns: 1fr;
+    gap: 22px;
+  }
+
+  .appointment-cta-content {
+    max-width: 650px;
+  }
+
+  .appointment-cta-content h2 {
+    font-size: 45px;
+  }
+
+  .appointment-cta-visual {
+    width: 100%;
+    max-width: 500px;
+    min-height: 420px;
+    margin: 0 auto;
+  }
+
+  .appointment-doctor-image {
+    max-height: 420px;
+  }
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 520px) {
+  .appointment-cta-section {
+    padding: 20px 0;
+  }
+
+  .appointment-cta-container {
+    width: 92%;
+    gap: 18px;
+  }
+
+  .appointment-cta-label {
+    gap: 9px;
+    padding: 6px 14px 6px 7px;
+    margin-bottom: 17px;
+
+    font-size: 12px;
+  }
+
+  .appointment-label-icon {
+    width: 34px;
+    height: 34px;
+  }
+
+  .appointment-cta-content h2 {
+    font-size: 34px;
+    line-height: 1.16;
+    letter-spacing: -0.5px;
+  }
+
+  .appointment-heading-line {
+    width: 190px;
+    height: 4px;
+    margin: 12px 0 15px 18px;
+  }
+
+  .appointment-cta-description {
+    font-size: 14px;
+    line-height: 1.65;
+    margin-bottom: 19px;
+  }
+
+  .appointment-cta-actions {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 15px;
+  }
+
+  .appointment-book-button {
+    min-height: 52px;
+    gap: 9px;
+    padding: 6px 8px 6px 15px;
+    font-size: 13px;
+  }
+
+  .appointment-button-arrow {
+    width: 38px;
+    height: 38px;
+  }
+
+  .appointment-contact-link {
+    min-height: 48px;
+    padding-left: 0;
+    border-left: none;
+  }
+
+  .appointment-phone-icon {
+    width: 45px;
+    height: 45px;
+  }
+
+  .appointment-contact-text small {
+    font-size: 12px;
+  }
+
+  .appointment-contact-text strong {
+    font-size: 14px;
+  }
+
+  .appointment-cta-visual {
+    min-height: 350px;
+  }
+
+  .appointment-doctor-background {
+    inset: 5% 0 0 0;
+    border-radius: 45% 45% 12% 0;
+  }
+
+  .appointment-doctor-image {
+    max-height: 350px;
+  }
+
+  .appointment-medical-decoration {
+    width: 65px;
+    height: 65px;
+    top: 30%;
+  }
+
+  .appointment-medical-decoration svg {
+    width: 45px;
+    height: 45px;
+  }
+
+  .appointment-medical-cross {
+    width: 45px;
+    height: 45px;
+    font-size: 30px;
+    border-radius: 14px;
+  }
+
+  .appointment-green-curve {
+    border-top-width: 5px;
+  }
+}
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 360px) {
+  .appointment-cta-content h2 {
+    font-size: 30px;
+  }
+
+  .appointment-cta-visual {
+    min-height: 290px;
+  }
+
+  .appointment-doctor-image {
+    max-height: 290px;
+  }
+}
+
+/* =========================================
+   ACCESSIBILITY
+========================================= */
+
+.appointment-book-button:focus-visible,
+.appointment-contact-link:focus-visible {
+  outline: 3px solid #80ba43;
+  outline-offset: 3px;
+}
+
+/* =========================================
+   REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .appointment-book-button,
+  .appointment-button-arrow,
+  .appointment-contact-link,
+  .appointment-phone-icon {
+    transition: none;
+  }
+}

@@ -1,0 +1,361 @@
+
+/* =========================================
+   STATISTICS SECTION
+========================================= */
+
+.statistics-section {
+  position: relative;
+  isolation: isolate;
+  width: 100%;
+  padding: 25px 0;
+  overflow: hidden;
+
+  color: #ffffff;
+  background-image: url("../../assets/home/staticbg.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+.statistics-overlay {
+  position: absolute;
+  z-index: -1;
+  inset: 0;
+
+  background:
+    radial-gradient(
+      circle at 15% 15%,
+      rgba(54, 148, 198, 0.28),
+      transparent 38%
+    ),
+    linear-gradient(
+      115deg,
+      rgba(5, 39, 78, 0.073),
+      rgba(5, 90, 143, 0.203)
+    );
+}
+
+.statistics-container {
+  position: relative;
+  z-index: 1;
+
+  width: min(94%, 1450px);
+  margin: 0 auto;
+}
+
+/* =========================================
+   HEADING
+========================================= */
+
+.statistics-heading {
+  margin-bottom: 27px;
+  text-align: center;
+}
+
+.statistics-eyebrow {
+  display: inline-block;
+  margin-bottom: 9px;
+
+  color: #bce5ff;
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 1.6px;
+}
+
+.statistics-heading h2 {
+  margin: 0;
+
+  color: #ffffff;
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: clamp(32px, 3.5vw, 46px);
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.statistics-heading h2 span {
+  color: #a7d76d;
+}
+
+.statistics-heading p {
+  max-width: 650px;
+  margin: 10px auto 0;
+
+  color: #d8eafa;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+/* =========================================
+   STATISTICS GRID
+========================================= */
+
+.statistics-grid {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  align-items: stretch;
+  gap: 0;
+}
+
+/* =========================================
+   STATISTIC CARD
+========================================= */
+
+.statistics-item {
+  position: relative;
+  min-width: 0;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  padding: 16px 10px;
+  text-align: center;
+
+  transition: background 0.3s ease;
+}
+
+.statistics-item + .statistics-item {
+  border-left: 1px solid rgba(255, 255, 255, 0.22);
+}
+
+.statistics-item:hover {
+  background: rgba(255, 255, 255, 0.06);
+}
+
+/* ICON */
+
+.statistics-icon {
+  width: 57px;
+  height: 57px;
+  margin-bottom: 12px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  color: #c7eaff;
+  background: rgba(255, 255, 255, 0.11);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 50%;
+
+  transition:
+    color 0.3s ease,
+    background 0.3s ease,
+    transform 0.3s ease;
+}
+
+.statistics-item:hover .statistics-icon {
+  color: #ffffff;
+  background: #39852d;
+  transform: translateY(-4px);
+}
+
+/* NUMBER */
+
+.statistics-number-wrap {
+  display: flex;
+  align-items: baseline;
+  justify-content: center;
+  min-height: 52px;
+}
+
+.statistic-number {
+  margin: 0;
+
+  color: #ffffff;
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: clamp(28px, 2.7vw, 42px);
+  font-weight: 700;
+  line-height: 1.2;
+
+  font-variant-numeric: tabular-nums;
+}
+
+/* LABEL */
+
+.statistics-label {
+  min-height: 42px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  margin: 8px 0 0;
+
+  color: #e5f3ff;
+  font-size: 14px;
+  font-weight: 650;
+  line-height: 1.45;
+}
+
+/* ACCENT */
+
+.statistics-accent {
+  display: block;
+  width: 38px;
+  height: 3px;
+  margin-top: 10px;
+
+  background: #8bc34a;
+  border-radius: 50px;
+
+  transition: width 0.3s ease;
+}
+
+.statistics-item:hover .statistics-accent {
+  width: 60px;
+}
+
+/* =========================================
+   LARGE DESKTOP
+========================================= */
+
+@media (min-width: 1400px) {
+  .statistics-item {
+    padding: 18px 13px;
+  }
+
+  .statistics-icon {
+    width: 63px;
+    height: 63px;
+  }
+
+  .statistics-label {
+    font-size: 15px;
+  }
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 1050px) {
+  .statistics-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    row-gap: 0;
+  }
+
+  .statistics-item:nth-child(4) {
+    border-left: none;
+  }
+
+  .statistics-item:nth-child(n + 4) {
+    border-top: 1px solid rgba(255, 255, 255, 0.22);
+    padding-top: 20px;
+  }
+
+  .statistic-number {
+    font-size: 38px;
+  }
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 600px) {
+  .statistics-section {
+    padding: 20px 0;
+  }
+
+  .statistics-container {
+    width: 92%;
+  }
+
+  .statistics-heading {
+    margin-bottom: 18px;
+  }
+
+  .statistics-eyebrow {
+    font-size: 12px;
+    letter-spacing: 1px;
+  }
+
+  .statistics-heading h2 {
+    font-size: 29px;
+  }
+
+  .statistics-heading p {
+    font-size: 13px;
+  }
+
+  .statistics-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .statistics-item {
+    padding: 15px 7px;
+  }
+
+  .statistics-item:nth-child(odd) {
+    border-left: none;
+  }
+
+  .statistics-item:nth-child(even) {
+    border-left: 1px solid rgba(255, 255, 255, 0.22);
+  }
+
+  .statistics-item:nth-child(n + 3) {
+    border-top: 1px solid rgba(255, 255, 255, 0.22);
+  }
+
+  .statistics-icon {
+    width: 47px;
+    height: 47px;
+    margin-bottom: 9px;
+  }
+
+  .statistics-icon svg {
+    width: 24px;
+    height: 24px;
+  }
+
+  .statistics-number-wrap {
+    min-height: 40px;
+  }
+
+  .statistic-number {
+    font-size: 30px;
+  }
+
+  .statistics-label {
+    min-height: 36px;
+    font-size: 12px;
+    margin-top: 5px;
+  }
+
+  .statistics-accent {
+    margin-top: 7px;
+  }
+}
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 360px) {
+  .statistics-heading h2 {
+    font-size: 26px;
+  }
+
+  .statistic-number {
+    font-size: 26px;
+  }
+
+  .statistics-item {
+    padding: 13px 5px;
+  }
+}
+
+/* =========================================
+   REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .statistics-item,
+  .statistics-icon,
+  .statistics-accent {
+    transition: none;
+  }
+}

@@ -1,0 +1,709 @@
+
+/* =========================================
+   SPECIALTIES SECTION
+========================================= */
+
+.specialties-section {
+  position: relative;
+  isolation: isolate;
+  width: 100%;
+  padding: 25px 0;
+  overflow: hidden;
+
+  background-color: #f5faff;
+  background-image: url("../../assets/home/specialtiesbg.png");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+/* MAIN CONTAINER */
+
+.specialties-container {
+  position: relative;
+  z-index: 2;
+
+  width: min(94%, 1500px);
+  margin: 0 auto;
+
+  display: grid;
+  grid-template-columns: minmax(300px, 0.85fr) minmax(0, 1.65fr);
+  align-items: center;
+  gap: 38px;
+}
+
+/* BACKGROUND DECORATIONS */
+
+.specialties-background-shape {
+  position: absolute;
+  z-index: -1;
+  pointer-events: none;
+  border-radius: 50%;
+}
+
+.shape-top {
+  width: 440px;
+  height: 180px;
+  top: -115px;
+  left: 15%;
+  background: rgba(195, 225, 249, 0.45);
+  transform: rotate(12deg);
+}
+
+.shape-bottom {
+  width: 550px;
+  height: 150px;
+  bottom: -105px;
+  right: 5%;
+  background: rgba(195, 225, 249, 0.45);
+  transform: rotate(-8deg);
+}
+
+/* =========================================
+   LEFT INTRODUCTION
+========================================= */
+
+.specialties-intro {
+  width: 100%;
+  max-width: 490px;
+}
+
+.specialties-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 11px;
+
+  padding: 7px 18px 7px 8px;
+  margin-bottom: 20px;
+
+  background: #e7f3ff;
+  border: 1px solid #d3e8fa;
+  border-radius: 50px;
+
+  color: #075b9b;
+  font-size: 14px;
+  font-weight: 800;
+  letter-spacing: 1.1px;
+}
+
+.specialties-label-icon {
+  width: 38px;
+  height: 38px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  color: #0876b9;
+  background: #ffffff;
+  border-radius: 50%;
+}
+
+.specialties-intro h2 {
+  margin: 0 0 19px;
+
+  color: #102f60;
+  font-family: "Playfair Display", Georgia, serif;
+  font-size: clamp(34px, 3.1vw, 47px);
+  font-weight: 700;
+  line-height: 1.16;
+  letter-spacing: -0.8px;
+}
+
+.specialties-intro h2 span {
+  position: relative;
+  display: inline-block;
+  color: #39852d;
+}
+
+.specialties-intro h2 span::after {
+  content: "";
+  position: absolute;
+
+  left: 0;
+  bottom: -5px;
+
+  width: 100%;
+  height: 4px;
+
+  background: #79b83e;
+  border-radius: 50%;
+  transform: rotate(-2deg);
+}
+
+.specialties-description {
+  max-width: 450px;
+  margin: 0 0 22px;
+
+  color: #435574;
+  font-size: 15px;
+  line-height: 1.7;
+}
+
+/* =========================================
+   BENEFITS
+========================================= */
+
+.specialties-benefits {
+  display: flex;
+  flex-direction: column;
+  gap: 13px;
+  margin-bottom: 22px;
+}
+
+.specialty-benefit {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.benefit-icon {
+  flex-shrink: 0;
+
+  width: 57px;
+  height: 57px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  color: #087ab7;
+  background: #ffffff;
+  border: 1px solid #e5f0f8;
+  border-radius: 50%;
+
+  box-shadow: 0 6px 17px rgba(27, 91, 139, 0.09);
+}
+
+.specialty-benefit h4 {
+  margin: 0 0 4px;
+
+  color: #102f60;
+  font-size: 16px;
+  font-weight: 800;
+}
+
+.specialty-benefit p {
+  margin: 0;
+
+  color: #536581;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+/* =========================================
+   EXPLORE BUTTON
+========================================= */
+
+.specialties-cta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 22px;
+
+  min-height: 55px;
+  padding: 6px 8px 6px 22px;
+
+  color: #ffffff;
+  background: linear-gradient(110deg, #087ab7, #07518b);
+  border-radius: 50px;
+
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 750;
+
+  box-shadow: 0 8px 20px rgba(5, 93, 151, 0.18);
+
+  transition:
+    transform 0.3s ease,
+    box-shadow 0.3s ease;
+}
+
+.specialties-cta:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 25px rgba(5, 93, 151, 0.25);
+}
+
+.cta-icon {
+  width: 41px;
+  height: 41px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  color: #07649f;
+  background: #ffffff;
+  border-radius: 50%;
+
+  transition: transform 0.3s ease;
+}
+
+.specialties-cta:hover .cta-icon {
+  transform: rotate(45deg);
+}
+
+/* =========================================
+   TREATMENT GRID
+========================================= */
+
+.specialties-grid {
+  width: 100%;
+  min-width: 0;
+
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+
+  align-items: stretch;
+}
+
+/* =========================================
+   TREATMENT CARD
+========================================= */
+
+.specialty-card {
+  position: relative;
+  min-width: 0;
+
+  overflow: hidden;
+
+  background: #ffffff;
+  border: 1px solid #e2edf6;
+  border-radius: 20px;
+
+  box-shadow: 0 8px 22px rgba(32, 93, 137, 0.11);
+
+  transition:
+    box-shadow 0.35s ease,
+    border-color 0.35s ease;
+}
+
+.specialty-card:hover {
+  border-color: #c7e0f3;
+  box-shadow: 0 15px 30px rgba(32, 93, 137, 0.17);
+}
+
+/* CARD IMAGE */
+
+.specialty-card-image {
+  position: relative;
+  width: 100%;
+  height: 155px;
+
+  overflow: hidden;
+
+  background: #dceefa;
+  border-radius: 19px 19px 0 0;
+}
+
+.specialty-card-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+
+  object-fit: cover;
+  object-position: center;
+
+  transition: transform 0.6s ease;
+}
+
+.specialty-card:hover .specialty-card-image img {
+  transform: scale(1.06);
+}
+
+.specialty-image-overlay {
+  position: absolute;
+  inset: 0;
+
+  background: linear-gradient(
+    180deg,
+    rgba(7, 55, 91, 0.02),
+    rgba(7, 55, 91, 0.15)
+  );
+
+  pointer-events: none;
+}
+
+/* GREEN IMAGE CURVE */
+
+.specialty-card-image::after {
+  content: "";
+  position: absolute;
+  z-index: 1;
+
+  left: -5%;
+  bottom: -27px;
+
+  width: 112%;
+  height: 47px;
+
+  background: #ffffff;
+  border-top: 5px solid #80ba43;
+  border-radius: 50% 50% 0 0;
+
+  transform: rotate(-3deg);
+  pointer-events: none;
+}
+
+/* FLOATING ICON */
+
+.specialty-icon {
+  position: absolute;
+  z-index: 3;
+
+  left: 17px;
+  bottom: -16px;
+
+  width: 59px;
+  height: 59px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  color: #0874b3;
+  background: #ffffff;
+
+  border: 1px solid #dcebf6;
+  border-radius: 50%;
+
+  box-shadow: 0 5px 13px rgba(18, 83, 130, 0.16);
+}
+
+/* CARD CONTENT */
+
+.specialty-card-content {
+  position: relative;
+
+  min-height: 165px;
+  padding: 41px 17px 18px;
+}
+
+.specialty-number {
+  display: none;
+}
+
+.specialty-card-content h3 {
+  margin: 0 0 9px;
+
+  color: #102f60;
+  font-size: 17px;
+  font-weight: 800;
+  line-height: 1.35;
+}
+
+.specialty-card-content p {
+  max-width: 100%;
+  margin: 0;
+
+  padding-right: 5px;
+
+  color: #435574;
+  font-size: 13px;
+  line-height: 1.55;
+}
+
+/* CARD ARROW */
+
+.specialty-arrow {
+  position: absolute;
+  right: 13px;
+  bottom: 17px;
+
+  width: 39px;
+  height: 39px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  color: #0769a8;
+  background: #edf6fd;
+
+  border: 1px solid #d9eaf7;
+  border-radius: 50%;
+
+  cursor: pointer;
+
+  transition:
+    color 0.3s ease,
+    background 0.3s ease,
+    transform 0.3s ease;
+}
+
+.specialty-arrow:hover {
+  color: #ffffff;
+  background: #0874b3;
+  transform: translateX(3px);
+}
+
+/* =========================================
+   LARGE LAPTOP
+========================================= */
+
+@media (min-width: 1400px) {
+  .specialties-container {
+    gap: 48px;
+  }
+
+  .specialties-grid {
+    gap: 22px;
+  }
+
+  .specialty-card-image {
+    height: 170px;
+  }
+
+  .specialty-card-content {
+    padding-left: 19px;
+    padding-right: 19px;
+  }
+}
+
+/* =========================================
+   TABLET
+========================================= */
+
+@media (max-width: 1100px) {
+  .specialties-container {
+    grid-template-columns: 1fr;
+    gap: 30px;
+  }
+
+  .specialties-intro {
+    max-width: 760px;
+  }
+
+  .specialties-intro h2 {
+    font-size: 42px;
+  }
+
+  .specialties-description {
+    max-width: 650px;
+  }
+
+  .specialties-benefits {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 15px;
+  }
+
+  .specialty-benefit {
+    align-items: center;
+  }
+
+  .benefit-icon {
+    width: 50px;
+    height: 50px;
+  }
+
+  .specialties-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+  }
+}
+
+/* =========================================
+   SMALL TABLET
+========================================= */
+
+@media (max-width: 768px) {
+  .specialties-container {
+    width: 92%;
+    gap: 25px;
+  }
+
+  .specialties-intro h2 {
+    font-size: 36px;
+  }
+
+  .specialties-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 15px;
+  }
+
+  .specialty-card-image {
+    height: 145px;
+  }
+
+  .specialty-card-content {
+    min-height: 160px;
+    padding: 40px 14px 17px;
+  }
+
+  .specialty-card-content h3 {
+    font-size: 16px;
+  }
+}
+
+/* =========================================
+   MOBILE
+========================================= */
+
+@media (max-width: 520px) {
+  .specialties-section {
+    padding: 20px 0;
+    background-position: center;
+  }
+
+  .specialties-container {
+    width: 92%;
+    gap: 23px;
+  }
+
+  .specialties-label {
+    gap: 9px;
+    padding: 6px 14px 6px 7px;
+    margin-bottom: 17px;
+    font-size: 12px;
+  }
+
+  .specialties-label-icon {
+    width: 34px;
+    height: 34px;
+  }
+
+  .specialties-intro h2 {
+    font-size: 33px;
+    line-height: 1.2;
+  }
+
+  .specialties-description {
+    font-size: 14px;
+    line-height: 1.65;
+  }
+
+  .specialties-benefits {
+    display: flex;
+    flex-direction: column;
+    gap: 13px;
+  }
+
+  .specialty-benefit {
+    gap: 12px;
+  }
+
+  .benefit-icon {
+    width: 48px;
+    height: 48px;
+  }
+
+  .specialty-benefit h4 {
+    font-size: 15px;
+  }
+
+  .specialty-benefit p {
+    font-size: 12px;
+  }
+
+  .specialties-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 12px;
+  }
+
+  .specialty-card {
+    border-radius: 16px;
+  }
+
+  .specialty-card-image {
+    height: 120px;
+    border-radius: 15px 15px 0 0;
+  }
+
+  .specialty-icon {
+    left: 11px;
+    bottom: -14px;
+    width: 45px;
+    height: 45px;
+  }
+
+  .specialty-icon svg {
+    width: 21px;
+    height: 21px;
+  }
+
+  .specialty-card-content {
+    min-height: 177px;
+    padding: 36px 11px 14px;
+  }
+
+  .specialty-card-content h3 {
+    font-size: 14px;
+    line-height: 1.4;
+  }
+
+  .specialty-card-content p {
+    font-size: 12px;
+    line-height: 1.5;
+  }
+
+  .specialty-arrow {
+    position: static;
+    width: 34px;
+    height: 34px;
+    margin-top: 11px;
+  }
+
+  .specialty-arrow svg {
+    width: 17px;
+    height: 17px;
+  }
+
+  .specialties-cta {
+    min-height: 50px;
+    padding-left: 17px;
+    font-size: 13px;
+  }
+
+  .cta-icon {
+    width: 37px;
+    height: 37px;
+  }
+}
+
+/* =========================================
+   VERY SMALL MOBILE
+========================================= */
+
+@media (max-width: 360px) {
+  .specialties-intro h2 {
+    font-size: 29px;
+  }
+
+  .specialties-grid {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .specialty-card-image {
+    height: 175px;
+  }
+
+  .specialty-card-content {
+    min-height: 145px;
+    padding: 39px 15px 15px;
+  }
+
+  .specialty-card-content h3 {
+    font-size: 17px;
+  }
+
+  .specialty-card-content p {
+    font-size: 13px;
+  }
+}
+
+/* =========================================
+   REDUCED MOTION
+========================================= */
+
+@media (prefers-reduced-motion: reduce) {
+  .specialty-card,
+  .specialty-card-image img,
+  .specialty-arrow,
+  .specialties-cta,
+  .cta-icon {
+    transition: none;
+  }
+}

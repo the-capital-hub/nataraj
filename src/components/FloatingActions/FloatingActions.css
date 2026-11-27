@@ -1,0 +1,240 @@
+
+/* =====================================
+   FLOATING ACTIONS
+===================================== */
+
+.floating-actions {
+  position: fixed;
+  right: 28px;
+  bottom: 28px;
+  z-index: 999;
+
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 15px;
+}
+
+/* =====================================
+   WHATSAPP BUTTON
+===================================== */
+
+.floating-whatsapp {
+  position: relative;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 66px;
+  height: 66px;
+
+  border-radius: 50%;
+  background: #25D366;
+  color: #FFFFFF;
+
+  box-shadow:
+    0 8px 25px rgba(37, 211, 102, 0.30),
+    0 0 0 7px rgba(37, 211, 102, 0.10);
+
+  transition: all 0.35s ease;
+}
+
+.whatsapp-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 34px;
+}
+
+.floating-whatsapp:hover {
+  transform: scale(1.08);
+  background: #1DB954;
+  box-shadow:
+    0 12px 30px rgba(37, 211, 102, 0.38),
+    0 0 0 10px rgba(37, 211, 102, 0.10);
+}
+
+/* WhatsApp Tooltip */
+
+.whatsapp-tooltip {
+  position: absolute;
+  right: 82px;
+  top: 50%;
+
+  transform: translateY(-50%) translateX(10px);
+
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+
+  width: max-content;
+  padding: 12px 17px;
+
+  background: #FFFFFF;
+  border-radius: 14px;
+
+  box-shadow: 0 8px 30px rgba(15, 45, 70, 0.13);
+
+  opacity: 0;
+  visibility: hidden;
+
+  transition: all 0.3s ease;
+}
+
+.whatsapp-tooltip::after {
+  content: "";
+
+  position: absolute;
+  right: -7px;
+  top: 50%;
+
+  width: 14px;
+  height: 14px;
+
+  background: #FFFFFF;
+  transform: translateY(-50%) rotate(45deg);
+}
+
+.whatsapp-tooltip strong {
+  position: relative;
+  z-index: 1;
+
+  color: var(--primary);
+  font-size: 14px;
+  white-space: nowrap;
+}
+
+.whatsapp-tooltip small {
+  position: relative;
+  z-index: 1;
+
+  color: var(--text-secondary);
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+.floating-whatsapp:hover .whatsapp-tooltip {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(-50%) translateX(0);
+}
+
+/* =====================================
+   BACK TO TOP
+===================================== */
+
+.floating-back-top {
+  position: relative;
+
+  width: 56px;
+  height: 56px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 50%;
+  background: var(--primary);
+  color: #FFFFFF;
+
+  box-shadow: 0 8px 24px rgba(24, 89, 166, 0.30);
+
+  transition: all 0.3s ease;
+}
+
+.floating-back-top:hover {
+  background: var(--primary-dark);
+  transform: translateY(-5px);
+}
+
+/* Back To Top Tooltip */
+
+.back-top-tooltip {
+  position: absolute;
+  right: 68px;
+
+  padding: 9px 13px;
+
+  border-radius: 8px;
+  background: #FFFFFF;
+
+  color: var(--primary);
+  font-size: 12px;
+  font-weight: 700;
+
+  white-space: nowrap;
+
+  box-shadow: var(--shadow-md);
+
+  opacity: 0;
+  visibility: hidden;
+
+  transition: all 0.3s ease;
+}
+
+.floating-back-top:hover .back-top-tooltip {
+  opacity: 1;
+  visibility: visible;
+}
+
+/* =====================================
+   RESPONSIVE
+===================================== */
+
+@media (max-width: 768px) {
+  .floating-actions {
+    right: 17px;
+    bottom: 20px;
+    gap: 13px;
+  }
+
+  .floating-whatsapp {
+    width: 58px;
+    height: 58px;
+  }
+
+  .whatsapp-icon {
+    font-size: 30px;
+  }
+
+  .floating-back-top {
+    width: 49px;
+    height: 49px;
+  }
+
+  .whatsapp-tooltip,
+  .back-top-tooltip {
+    display: none;
+  }
+}
+
+@media (max-width: 380px) {
+  .floating-actions {
+    right: 13px;
+    bottom: 15px;
+  }
+
+  .floating-whatsapp {
+    width: 54px;
+    height: 54px;
+  }
+
+  .floating-back-top {
+    width: 46px;
+    height: 46px;
+  }
+}
+
+/* =====================================
+   REDUCED MOTION
+===================================== */
+
+@media (prefers-reduced-motion: reduce) {
+  .floating-whatsapp,
+  .floating-back-top,
+  .whatsapp-tooltip,
+  .back-top-tooltip {
+    transition: none;
+  }
+}
