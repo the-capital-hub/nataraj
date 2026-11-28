@@ -25,13 +25,46 @@ import logo from "../../assets/logo.png";
 
 import "./Navbar.css";
 
+
 const treatmentLinks = [
-  { label: "Knee and Lower Limb", path: "/treatments/knee" },
-  { label: "Shoulder and Upper Limb", path: "/treatments/shoulder" },
-  { label: "Sports Injuries", path: "/sports-injuries" },
-  { label: "Trauma and Fractures", path: "/trauma-fractures" },
-  { label: "Joint Preservation", path: "/joint-preservation" }
+  {
+    label: "All Treatments",
+    path: "/services",
+  },
+  {
+    label: "Knee Replacement Surgery",
+    path: "/services/knee-replacement",
+  },
+  {
+    label: "Shoulder Replacement Surgery",
+    path: "/services/shoulder-replacement",
+  },
+  {
+    label: "Knee Arthroscopy",
+    path: "/services/knee-arthroscopy",
+  },
+  {
+    label: "Shoulder Arthroscopy",
+    path: "/services/shoulder-arthroscopy",
+  },
+  {
+    label: "Sports Injury Treatment",
+    path: "/services/sports-injury-treatment",
+  },
+  {
+    label: "Fracture Management",
+    path: "/services/fracture-management",
+  },
+  {
+    label: "Ligament Reconstruction",
+    path: "/services/ligament-reconstruction",
+  },
+  {
+    label: "Joint Preservation",
+    path: "/services/joint-preservation",
+  },
 ];
+
 
 const resourceLinks = [
   { label: "Patient Resources", path: "/patient-resources" },
@@ -284,7 +317,7 @@ const Navbar = () => {
           {/* Appointment Button */}
 
           <Link
-            to="/contact"
+            to="/appointment"
             className="appointment-button"
           >
             <CalendarDays size={18} />
